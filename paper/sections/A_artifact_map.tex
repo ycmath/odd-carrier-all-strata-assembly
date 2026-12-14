@@ -1,0 +1,58 @@
+\section{Formalization and Artifact Map}
+\label{app:artifact-map}
+
+Sections~\ref{sec:normal-form}--\ref{sec:n1b-higher} correspond to the Lean~4.35.0
+core-only declarations and Python checks in \texttt{odd-carrier-all-strata-assembly}
+(Release~15, DOI pending, continuing \cite{yang_onehot_2026,yang_hub_2026}, Table~\ref{tab:artifact-map}),
+reproduced via \texttt{lake build}, \texttt{Axcheck.lean}, \texttt{MutG2\_drop\_C4.lean} (\texttt{exit 1}),
+\texttt{verify\_all\_strata.py}, and \texttt{build\_paper.py}.
+
+\begin{table}[!htbp]
+\centering
+\caption{Traceability map linking claims to Lean~4.35.0 and Python artifacts.}
+\label{tab:artifact-map}
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{1.8pt}
+\renewcommand{\arraystretch}{0.88}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{0.145\textwidth} >{\raggedright\arraybackslash}p{0.275\textwidth} >{\raggedright\arraybackslash}p{0.56\textwidth} @{}}
+\toprule
+Claim & Module / Script & Exact Theorem / Verification Target \\
+\midrule
+Lemma~\ref{lem:wprime} ($W'$ invariant) &
+\texttt{OddCarrier/\allowbreak WPrime.lean}, \texttt{OddCarrier/\allowbreak Terms.lean} &
+\texttt{Wprime\_sub\_V}, \texttt{Wprime\_RxR}, \texttt{covering\_term\_onehot}, \texttt{Term.eval\_origin\_confinement} \\
+Def.~\ref{def:descriptors}--\ref{def:spec} &
+\texttt{OddCarrier/\allowbreak Descriptors.lean} &
+\texttt{extractProfile\_Spec}, \texttt{realizesR\_satisfies\_Spec} \\
+Lemma~\ref{lem:five-case} (5-case) &
+\texttt{OddCarrier/\allowbreak Guards.lean} &
+\texttt{eval\_branchGap\_overlap\_case1}--\texttt{case3b}, \texttt{eval\_maskQOfPart\_mixed} \\
+Theorem~\ref{thm:df2-spec} (bijection) &
+\texttt{OddCarrier/\allowbreak Assembly.lean} &
+\texttt{assembleTerm\_realizes}, \texttt{realizable\_iff\_Spec}, \texttt{DF2\_roundtrip\_profile}, \texttt{assembleTerm\_size\_bound} \\
+Theorem~\ref{thm:mut-g2} ($\USpec$ gap) &
+\texttt{OddCarrier/\allowbreak MutG2.lean}, \texttt{mutants/\allowbreak MutG2\_drop\_C4.lean} &
+\texttt{witness41\_U3Spec}, \texttt{witness41\_not\_Spec}, \texttt{mutG2\_direct\_obstruction}, negative mutant (\texttt{exit 1}) \\
+Theorem~\ref{thm:counting-fz} ($F \cdot Z_{\Covern}$) &
+\texttt{OddCarrier/\allowbreak Counting.lean} &
+\texttt{evenProfileCount\_eq\_evenCount}, \texttt{Spec\_iff\_indep\_active\_masks}, \texttt{card\_Spec\_eq\_F\_mul\_Z}, \texttt{card\_Spec\_subtype\_eq\_F\_mul\_Z} \\
+Theorem~\ref{thm:n1a} \& Table~\ref{tab:n5-separation} &
+\texttt{OddCarrier/\allowbreak Counting.lean} &
+\texttt{N1a\_two\_branch\_theorem}, \texttt{N1a\_strict\_two\_valued}, \texttt{anchor\_F\_2\_3}, \texttt{anchor\_O\_3\_2}, \texttt{anchor\_rem\_4\_1}, \texttt{anchor\_O\_4\_2\_50digits}, \texttt{anchor\_n5\_tier\_separation} \\
+Theorem~\ref{thm:n1b} ($n=4,5$) &
+\texttt{OddCarrier/\allowbreak Counting.lean} &
+\texttt{dInact\_4\_all\_k}, \texttt{N1b\_petersen\_corona\_all\_k}, \texttt{petersen\_indep\_poly\_exact} \\
+Theorem~\ref{thm:n6-corona}, Prop.~\ref{prop:n7-corona}, Thm.~\ref{thm:nonint-4567} &
+\texttt{OddCarrier/\allowbreak HigherStrata.lean} &
+\texttt{dInact\_6\_all\_k}, \texttt{D6\_non\_integer\_all\_k}, \texttt{D7\_non\_integer\_all\_k}, \texttt{D6\_remainders\_last6\_exact}, \texttt{D7\_remainders\_last6\_exact}, \texttt{D4\_not\_dvd\_all\_k}--\texttt{D6\_not\_dvd\_all\_k} \\
+Axioms ($316/316$) &
+\texttt{lean/Axcheck.lean}, \texttt{lean/axcheck.log} &
+$132$ targets audited in \texttt{axcheck.log} ($131$ theorems $+$ \texttt{OddCarrier.\allowbreak Iso.\allowbreak extendInj}) and $316$ public theorems within \texttt{[propext, Quot.sound]} \\
+Python cross-check &
+\texttt{verification/\allowbreak verify\_all\_strata.py} &
+Reproduces all $17$ anchors in \texttt{petersen\_n5\_exact.json}, \texttt{C2-P4}, \texttt{D5 (4,3)}, and \texttt{Mut-G2} \\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}

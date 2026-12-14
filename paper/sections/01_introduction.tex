@@ -1,0 +1,57 @@
+\section{Introduction}
+\label{sec:intro}
+
+Clones on finite flat lattices admit structural descriptions through Baker--Pixley interpolation,
+two-fold projection characterization, and finite clone classification
+\cite{baker_pixley_1975,lau_2006,post_1941,hoefnagel_2019}, yet enumerating constant-free operations
+across all arities and strata reduces directly to weighted independent-set cover-graph counts.
+For $k \ge 1$, let $\Mk = \{\bot, \top, e\} \sqcup A_{\mathrm{nf}}$ be the flat lattice with
+bottom $\bot$, top $\top$, fixed atom $e$, and $2k$ pairwise incomparable non-fixed atoms
+$A_{\mathrm{nf}} = \{r_i, P r_i : i \in \mathrm{Fin}\, k\}$, so that $|\Mk| = 2k + 3$ and any two
+distinct atoms meet at $\bot$ and join at $\top$.
+The odd flat carrier $R = A_{\mathrm{nf}} \cup \{e\} = \Mk \setminus \{\bot, \top\}$ has
+cardinality $2k + 1$, and the involutive automorphism $P$ swaps $r_i \leftrightarrow P r_i$ while
+fixing $\bot$, $\top$, and $e$.
+Earlier studies determined the cost of complementation on $D_4$ \cite{yang_wcy2_2026}, disproved
+linear routing for ternary selectors on $M_k$ ($k \ge 3$) with exact fiber $103{,}275$
+\cite{yang_odd_selector_2026} (extended here down to $Z_{\mathrm{Cover}_3}(w_{1,3}) = 1{,}215$ on $M_1$ and
+stabilization already at $k = 2$), classified per-signature clone blocks on flat carriers
+\cite{yang_flat_counting_2026}, and proved a one-hot assembly dichotomy on odd flat carriers
+\cite{yang_onehot_2026} within the dual-rail carrier program \cite{yang_hub_2026}.
+
+What remained open at general arity $n \ge 4$ was a direct all-strata assembly normal form handling
+both single-atom A-band blocks and intermediate diffuse blocks simultaneously, together with an
+exact closure of the counting factorization across all $k, n \ge 1$.
+Earlier formulations conjectured a direct product of $F(k,n)$ and the linear signature-stratum
+law count $|L(n,k)| = e_k^{n-1}(e_k + 2n)$ when $n \ge 4$.
+Theorem~\ref{thm:n1a} and Theorem~\ref{thm:nonint-4567} confirm that the true even-base fiber size
+$Z_{\Covern}(w)$ strictly exceeds $|L(n,k)|$ for every $n \ge 4, k \ge 1$ and fails to be divisible
+by $|L(n,k)|$ for all $k \ge 1$ when $n \in \{4,5,6,7\}$.
+
+This paper establishes four main theorems.
+Theorem~\ref{thm:df2-spec} constructs a direct all-strata lattice assembly normal form over
+$\{\wedge, \vee, P\}$ indexed by even orbit descriptors $\pi$ and nontrivial gap descriptors
+$g = (B, \pi)$, proving a canonical bijection between realizable $n$-ary operations $\Ok$ and the
+four-constraint space $\Spec$.
+Theorem~\ref{thm:mut-g2} provides an explicit $(4,1)$ witness separating the three-constraint
+subsystem $\USpec$ from $\Spec$ by exhibiting an unrealizable covering pair of size-two blocks.
+Theorem~\ref{thm:counting-fz} derives the exact all-parameter factorization
+$|\Ok| = F(k,n) Z_{\Covern}(w)$ for all $k, n \ge 1$, cleanly separating the four counting invariants
+$|L(n,k)|$, $F(k,n)$, $Z_{\Covern}(w)$, and $|\Ok|$.
+Theorem~\ref{thm:n1a}, Theorem~\ref{thm:n1b}, Theorem~\ref{thm:n6-corona}, Proposition~\ref{prop:n7-corona},
+and Theorem~\ref{thm:nonint-4567} establish the universal two-branch decomposition for $n \ge 3$,
+the exact $n=5$ Petersen corona and $n=6$ matching corona, the $267$-term $n=7$ corona reduction,
+and strict non-integrality $D_n(k) \notin \mathbb{Z}$ for all $k \ge 1$ and $n \in \{4,5,6,7\}$.
+
+Three notation and boundary normalizations are maintained throughout.
+First, at $(n,k) = (4,2)$, the exact count $|\mathcal{O}_{2,4}|$ has $50$ decimal digits with
+$21$ trailing zeros, matching $v_5(|\mathcal{O}_{2,4}|) = 21$ and correcting an earlier $47$-digit
+prose truncation.
+Second, $|D_g| = 2b_g + 1$ denotes the cardinality of the orbit output domain of a gap $g$,
+whereas $d_g \in D_g$ denotes the chosen profile output on that gap.
+Third, on $(n,k) = (4,3)$, every $(\mathrm{base}, \mathrm{sig})$ fiber contains $108$ constant-forced and $108$
+free diffuse points out of $216$ under A-active ($0$ forced under A-inactive), with $3$ values on
+$S/C$ pairs and $5$ on $X$ pairs across $7$ ambient atoms, whereas archived $30$-vector capped
+samples ($36\text{--}84/216$ summary, $6/216$ and $54/216$ dump, counts
+$\{0:3, 6:1, 36:1, 54:1, 72:2, 84:2, 108:30\}$) reflect $6s + 6c + 24x$ constant-$e$ points
+among $18$ diffuse $\Gamma$-orbits ($6$ masks $\times$ $\{S(6), C(6), X(24)\}$).

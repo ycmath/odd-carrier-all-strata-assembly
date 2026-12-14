@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "odd_carrier_all_strata",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

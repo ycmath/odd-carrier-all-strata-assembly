@@ -1,0 +1,9 @@
+name = "odd_carrier_all_strata"
+version = "1.0.0"
+defaultTargets = ["OddCarrier", "Axcheck"]
+
+[[lean_lib]]
+name = "OddCarrier"
+
+[[lean_lib]]
+name = "Axcheck"

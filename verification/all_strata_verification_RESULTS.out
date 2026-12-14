@@ -1,0 +1,27 @@
+=== Series #15 (odd-carrier-all-strata-assembly) Exact Verification ===
+Petersen poly coeffs: [1, 10, 30, 30, 5] (total=76)
+Cover_5[diffuse] is Petersen o K_1: True
+Anchors passed: 17/17
+  [PASS] C1_EF3_3_1_O_eq_19440: True
+  [PASS] C1_EF3_3_1_fiber_eq_1215: True
+  [PASS] C1_7_3_2_fiber_eq_103275: True
+  [PASS] C1_7_3_3_fiber_eq_103275: True
+  [PASS] C1_D5_L4_1_eq_81c_x_89: True
+  [PASS] C2_P4_4_1_O_exact: True
+  [PASS] C2_P4_4_2_O_exact_json_50digits: True
+  [PASS] C2_P4_4_2_fiber_exact_json: True
+  [PASS] C2_P4_4_2_prose_md_missing_one_000_group: True
+  [PASS] C2_P4_4_1_D4_1_eq_403785_over_89: True
+  [PASS] C1_C5_k5_L5_5_digits_173: True
+  [PASS] C1_C5_k5_e5_exact: True
+  [PASS] fiber_stabilization_n3_k2_eq_k3: True
+  [PASS] fiber_stabilization_n4_k3_eq_k4: True
+  [PASS] fiber_stabilization_n5_k4_eq_k5: True
+  [PASS] D_4_k_non_integer_all_k1_to_5: True
+  [PASS] D_5_k_non_integer_all_k1_to_5: True
+n=5 digit separation (|L|,F,Z,|O|): k=4=(173,173,242,415), k>=5=(173,174,242,416)
+n=6 core: 35v/115e, core_indep=590873, remainders=['677028', '404823', '594331', '503744', '311820']
+n=7 core: 456 KG(7,2), 8 orbits, L4uL5_indep=22021982, remainders=['165918', '062918', '073468', '354003', '047176', '056652']
+P10 finite replay grids: [(1, 1, 3), (1, 2, 5), (2, 1, 9), (2, 2, 25), (3, 1, 27), (4, 1, 81)]
+Mut-G2 (4,1) closure size: 11, Anf x Anf pairs: 0, unrealizable=True
+VERIFICATION_PASS: ALL_CHECKS_OK

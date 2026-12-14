@@ -1,0 +1,156 @@
+\section{All-Parameter Enumeration and the Two-Branch Cover Law}
+\label{sec:counting-n1a}
+
+Define the finite signed-partition enumeration counts via Stirling numbers of the second kind
+$S(m, b)$ for all $k \ge 1$ and $m, n \ge 0$,
+\[
+F(k, n) = \prod_{b=1}^{\min(k, n)} (2b)^{S(n, b) 2^{n-b}}, \qquad
+A(k, m) = \prod_{b=1}^{\min(k, m)} (2b + 1)^{S(m, b) 2^{m-b}},
+\]
+with empty products equal to $1$.
+Clearly $F(k, n)$ stabilizes at $k \ge n$ and $A(k, m)$ stabilizes at $k \ge m$.
+For any subset $B \subseteq [n]$ of coordinates, write $w_{k,n}(B) = A(k, n - |B|) - 1$ for its
+active choice weight.
+Let $\Covern$ denote the graph on proper nonempty subsets $\emptyset \subsetneq B \subsetneq [n]$
+in which $B_1$ and $B_2$ are adjacent precisely when $\mathrm{Covers}(B_1, B_2)$ ($B_1 \cup B_2 = [n]$),
+and define its weighted independence polynomial
+\[
+Z_{\Covern}(w) = \sum_{\substack{I \subseteq \mathcal{P}^*([n]) \\ I \text{ independent in } \Covern}}
+  \prod_{B \in I} w_{k,n}(B),
+\]
+where $\mathcal{P}^*([n]) = \{B \subseteq [n] : 1 \le |B| \le n - 1\}$.
+
+\begin{theorem}[All-Parameter Factorization $|\Ok| = F(k,n) Z_{\Covern}(w)$]
+\label{thm:counting-fz}
+For all $k \ge 1$ and $n \ge 1$, constructive partial-partition induction yields exact counts
+$S(m, b)\, 2^{m-b}$ canonical signed $b$-block partitions of an $m$-element set.
+Summing independent-subset choices over $\Spec$ in Theorem~\ref{thm:df2-spec} therefore satisfies
+\[
+|\Ok| = F(k, n) \cdot Z_{\Covern}(w).
+\]
+\end{theorem}
+
+\begin{proof}
+Each canonical $b$-block signed orbit partition $\sigma$ on $[n]$ gives $2b$ choices for its even
+output, while each proper $e$-mask $B$ with complement size $m = n - |B|$ has $S(m, b)\, 2^{m-b}$
+gap descriptors $g = (B, \pi)$ of block count $b$, each admitting $2b + 1$ choices ($\mathrm{none}$
+for $e$ plus $2b$ active pairs in $\mathrm{Fin}\, b \times \mathbb{Z}_2$).
+Every gap descriptor sharing the same mask $B$ has identical adjacency to every other mask $B'$
+in $\Covern$ (depending only on $B \cup B' = [n]$).
+Choosing whether at least one descriptor of mask $B$ is active contributes weight
+$\bigl(\prod_{g : B_g = B} (2b_g + 1)\bigr) - 1 = A(k, n - |B|) - 1 = w_{k,n}(B)$ independently
+across any independent set $I$ of $\Covern$.
+Multiplying by the $F(k,n)$ choices on the disjoint even stratum yields $|\Ok| = F(k, n) Z_{\Covern}(w)$.
+\end{proof}
+
+In the local forcing-layer formulation, an \emph{$e$-forcing signature} $\sigma$ has
+$b(\sigma) = k + 1$ orbit blocks (all $k$ non-fixed orbits plus one all-$S$ $e$-block chosen
+among $q$ eligible all-$S$ blocks), giving $(2k+1)^q$ completions for $k \ge 2$ ($2q+1$ at
+$k=1$), while all-strata assembly splits those counts over proper masks $B$ guarded by $Q_J(p)$.
+
+To evaluate $Z_{\Covern}(w)$ for $n \ge 3$, partition $\mathcal{P}^*([n])$ into three layers:
+\begin{enumerate}[label=(\arabic*),leftmargin=2.2em,itemsep=2pt]
+\item A-band vertices $\mathcal{A}_n = \{B : |B| = n - 1\}$ ($n$ vertices forming a clique $K_n$, each with weight $w_{k,n}(B) = A(k,1) - 1 = 2$),
+\item cell vertices $\mathcal{C}_n = \{B : |B| = 1\}$ ($n$ pairwise non-adjacent vertices, each with weight $A(k, n-1) - 1 = e_k(n) - 1$, where $e_k(n) = A(k, n-1)$ for $n \ge 2$ and $e_k(1) = 1$),
+\item diffuse vertices $\mathcal{D}_n = \{B : 2 \le |B| \le n - 2\}$.
+\end{enumerate}
+Observe that $\mathcal{C}_n$ has zero internal edges and zero edges to $\mathcal{D}_n$, while
+every A-band vertex $B_a = [n] \setminus \{a\} \in \mathcal{A}_n$ covers every vertex containing $a$
+and leaves isolated survival subgraph $\{B \in \mathcal{C}_n \cup \mathcal{D}_n : a \notin B\}$
+with zero internal edges.
+Define
+\[
+d_{\mathrm{inact}}(k, n) = Z_{\Covern[\mathcal{D}_n]}(w), \qquad
+d_{\mathrm{act}}(k, n) = \begin{cases}
+1, & n \le 3, \\
+\prod_{j=2}^{n-2} A(k, n-j)^{\binom{n-1}{j}}, & n \ge 4,
+\end{cases}
+\]
+and define the linear signature-stratum law count $|L(n, k)| = e_k(n)^{n-1}(e_k(n) + 2n)$ for $n \ge 3$.
+
+\begin{theorem}[Universal Two-Branch Cover Law]
+\label{thm:n1a}
+For all $n \ge 3$ and $k \ge 1$, the cover-complement partition function factors into two branches
+according to whether any A-band vertex is active:
+\begin{equation}
+\label{eq:n1a}
+Z_{\Covern}(w) = e_k(n)^{n-1}\Bigl(e_k(n)\, d_{\mathrm{inact}}(k, n) + 2n\, d_{\mathrm{act}}(k, n)\Bigr).
+\end{equation}
+Moreover, the two diffuse branches satisfy $d_{\mathrm{inact}}(k, 3) = d_{\mathrm{act}}(k, 3) = 1$ at $n = 3$
+(so $Z_{\mathrm{Cover}_3}(w) = |L(3,k)|$), and $d_{\mathrm{act}}(k, n) < d_{\mathrm{inact}}(k, n)$ holds for
+every $k \ge 1$ if and only if $n \ge 4$.
+The formula~\eqref{eq:n1a} fails at $n = 1, 2$ ($e_k(1)^0(e_k(1) + 2) = 3 \ne 1$ and
+$e_k(2)^1(e_k(2) + 4) = 21 \ne 5$ at $k = 1$).
+\end{theorem}
+
+\begin{proof}
+Because $\mathcal{A}_n$ is a clique of size $n$ with common weight $2$, any independent set of
+$\Covern$ contains either zero vertices from $\mathcal{A}_n$ or a single vertex $B_a \in \mathcal{A}_n$.
+When no vertex of $\mathcal{A}_n$ is selected, $\mathcal{C}_n$ contributes $n$ isolated vertices
+with $(1 + w) = e_k(n)$ independently of $\mathcal{D}_n$, producing $e_k(n)^n d_{\mathrm{inact}}(k, n)$.
+When $B_a \in \mathcal{A}_n$ ($n$ choices, weight $2$) is selected, all remaining $n-1$ surviving
+cells ($\{j\}$ for $j \ne a$) and $\binom{n-1}{j}$ surviving diffuse vertices at each size
+$2 \le j \le n-2$ exclude coordinate $a$, eliminating every pair with union $[n]$ and giving
+$2 e_k(n)^{n-1} d_{\mathrm{act}}(k, n)$ per A-band vertex.
+At $n = 3$, $\mathcal{D}_3 = \emptyset$ forces $d_{\mathrm{inact}} = d_{\mathrm{act}} = 1$.
+When $n \ge 4$, partitioning $\mathcal{D}_n$ by membership of coordinate $0$ matches
+$\mathcal{D}_n \cap \{B : 0 \notin B\}$ directly to $d_{\mathrm{act}}(k, n)$ while
+$\mathcal{D}_n \cap \{B : 0 \in B\}$ contains $\{0, 1\}$ with weight $A(k, n-2) - 1 \ge 2$,
+yielding strictly positive extra terms in $Z_{\Covern[\mathcal{D}_n]}(w)$ and proving
+$d_{\mathrm{act}}(k, n) < d_{\mathrm{inact}}(k, n)$.
+\end{proof}
+
+\begin{table}[t]
+\centering
+\caption{Exact four-tier stabilization and digit separation across $k = 1, \dots, 5$ at $n = 5$ (from Theorems~\ref{thm:counting-fz} and~\ref{thm:n1a}), alongside $n \le 4$ benchmark anchors.}
+\label{tab:n5-separation}
+\small
+\begin{tabular}{@{}ccrrrr@{}}
+\toprule
+$n$ & $k$ & $|L(n,k)|$ & $F(k,n)$ & $Z_{\Covern}(w)$ & $|\Ok|$ \\
+ & & (digits / value) & (digits / value) & (digits / value) & (digits / value) \\
+\midrule
+$1$ & $\ge 1$ & --- & $2$ & $1$ & $2$ \\
+$2$ & $1$ & --- & $4$ & $5$ & $20$ \\
+$2$ & $\ge 2$ & --- & $16$ & $5$ & $80$ \\
+$3$ & $1$ & $1{,}215$ & $16$ & $1{,}215$ & $19{,}440$ \\
+$3$ & $2$ & $103{,}275$ & $65{,}536$ & $103{,}275$ & $6{,}768{,}230{,}400$ \\
+$3$ & $\ge 3$ & $103{,}275$ & $393{,}216$ & $103{,}275$ & $40{,}609{,}382{,}400$ \\
+\midrule
+$4$ & $1$ & $47{,}298{,}249$ & $256$ & $214{,}587{,}904{,}185$ & $54{,}934{,}503{,}471{,}360$ \\
+$4$ & $2$ & $25$ digits & $20$ digits & $31$ digits & $50$ digits \\
+\midrule
+$5$ & $1$ & $20$ digits & $65{,}536$ ($5$ digits) & $39$ digits & $44$ digits \\
+$5$ & $2$ & $117$ digits & $78$ digits & $178$ digits & $256$ digits \\
+$5$ & $3$ & $168$ digits & $155$ digits & $238$ digits & $392$ digits \\
+$5$ & $4$ & $173$ digits & $173$ digits & $242$ digits & $415$ digits \\
+$5$ & $\ge 5$ & $173$ digits & $174$ digits & $242$ digits & $416$ digits \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Theorem~\ref{thm:counting-fz} and Theorem~\ref{thm:n1a} reveal three distinct $k$-stabilization
+thresholds: diffuse factors $d_{\mathrm{inact}}$ and $d_{\mathrm{act}}$ stabilize at $k \ge n - 2$,
+full fiber $Z_{\Covern}(w)$ and law $|L(n,k)|$ stabilize at $k \ge n - 1$, and total cardinality
+$|\Ok|$ stabilizes at $k \ge n$.
+At $n = 5$, Table~\ref{tab:n5-separation} exhibits complete separation between $|L(5,4)| = |L(5,5)|$
+($173$ digits), $F(4,5)$ ($173$ digits) versus $F(5,5)$ ($174$ digits), the common fiber
+$Z_{\mathrm{Cover}_5}(w)$ ($242$ digits for $k \ge 4$), $|\mathcal{O}_{4,5}|$ ($415$ digits), and
+$|\mathcal{O}_{5,5}| = 10\,|\mathcal{O}_{4,5}|$ ($416$ digits).
+At $(n, k) = (4, 2)$, direct evaluation of $F(2,4)\,Z_{\mathrm{Cover}_4}(w)$ yields the $50$-digit
+integer
+\[
+|\mathcal{O}_{2,4}| = \texttt{33366471066190860977172381696000000000000000000000},
+\]
+whose $21$ trailing zeros match the $5$-adic valuation $v_5(|\mathcal{O}_{2,4}|) = 21$ and resolve
+the earlier $47$-digit prose truncation.
+
+Finally, on the finite $(4, 3)$ grid ($k = 3$ with $7$ ambient elements in $R$), every $(\mathrm{base}, \mathrm{sig})$
+fiber contains $216$ diffuse inputs.
+Under an active A-band assignment, exactly $108$ diffuse points are constant-forced and $108$
+remain free, with at most $3$ distinct values on each $S/C$-pair diffuse point and $5$ on each
+$X$-pair diffuse point, whereas an inactive A-band leaves $0$ of $216$ diffuse points forced.
+Observed constant-$e$ counts in the $40$ archived $30$-vector classes ($36\text{--}84/216$ summary,
+$6/216$ and $54/216$ dump, distribution $\{0:3, 6:1, 36:1, 54:1, 72:2, 84:2, 108:30\}$, zero
+non-$e$ constant points) count $6s + 6c + 24x$ points among the $18$ diffuse $\Gamma$-orbits
+($6$ masks $\times$ $\{S(6), C(6), X(24)\}$).

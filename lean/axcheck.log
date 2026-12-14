@@ -1,0 +1,132 @@
+'OddCarrier.M.meet_assoc' depends on axioms: [propext]
+'OddCarrier.M.join_assoc' depends on axioms: [propext]
+'OddCarrier.M.meet_eq_cases' depends on axioms: [propext]
+'OddCarrier.M.join_eq_cases' depends on axioms: [propext]
+'OddCarrier.Wprime_sub_V' depends on axioms: [propext]
+'OddCarrier.Wprime_RxR' depends on axioms: [propext]
+'OddCarrier.Term.eval_origin_confinement' depends on axioms: [propext, Quot.sound]
+'OddCarrier.Iso.term_equivariant' depends on axioms: [propext]
+'OddCarrier.Iso.extendInj' depends on axioms: [propext]
+'OddCarrier.covering_term_onehot' depends on axioms: [propext]
+'OddCarrier.inPart_iso_of_rep' depends on axioms: [propext]
+'OddCarrier.exists_even_mem' depends on axioms: [propext, Quot.sound]
+'OddCarrier.exists_gap_mem' depends on axioms: [propext, Quot.sound]
+'OddCarrier.extractProfile_realizesR' depends on axioms: [propext, Quot.sound]
+'OddCarrier.realizesR_satisfies_Spec' depends on axioms: [propext, Quot.sound]
+'OddCarrier.extractProfile_Spec' depends on axioms: [propext, Quot.sound]
+'OddCarrier.eval_maskQOfPart_all_anf' depends on axioms: [propext, Quot.sound]
+'OddCarrier.eval_maskQOfPart_all_e' depends on axioms: [propext, Quot.sound]
+'OddCarrier.eval_maskQOfPart_mixed' depends on axioms: [propext, Quot.sound]
+'OddCarrier.eval_branchEven_own' depends on axioms: [propext, Quot.sound]
+'OddCarrier.eval_branchEven_other_even' depends on axioms: [propext, Quot.sound]
+'OddCarrier.eval_branchGap_own' depends on axioms: [propext, Quot.sound]
+'OddCarrier.eval_branchGap_overlap_case1' depends on axioms: [propext, Quot.sound]
+'OddCarrier.eval_branchGap_overlap_case2a' depends on axioms: [propext, Quot.sound]
+'OddCarrier.eval_branchGap_overlap_case2b' depends on axioms: [propext, Quot.sound]
+'OddCarrier.eval_branchGap_overlap_case3a' depends on axioms: [propext, Quot.sound]
+'OddCarrier.eval_branchGap_overlap_case3b' depends on axioms: [propext, Quot.sound]
+'OddCarrier.InEven_unique' depends on axioms: [propext]
+'OddCarrier.InGap_unique' depends on axioms: [propext]
+'OddCarrier.assembleTerm_realizes' depends on axioms: [propext, Quot.sound]
+'OddCarrier.realizable_iff_Spec' depends on axioms: [propext, Quot.sound]
+'OddCarrier.DF2_roundtrip_profile' depends on axioms: [propext, Quot.sound]
+'OddCarrier.DF2_bijection_witness' depends on axioms: [propext, Quot.sound]
+'OddCarrier.assembleTerm_size_bound' depends on axioms: [propext, Quot.sound]
+'OddCarrier.enumPartialRaw_nodup' depends on axioms: [propext, Quot.sound]
+'OddCarrier.enumPartialRaw_count_b' depends on axioms: [propext, Quot.sound]
+'OddCarrier.countTrueUpto_eq_countTrue' depends on axioms: [propext]
+'OddCarrier.indepSum_perm' depends on axioms: [propext, Quot.sound]
+'OddCarrier.indepSum_eq_prod_of_no_edges' depends on axioms: [propext, Quot.sound]
+'OddCarrier.indepSum_clique_append' depends on axioms: [propext, Quot.sound]
+'OddCarrier.indepSum_append_isolated' depends on axioms: [propext, Quot.sound]
+'OddCarrier.indepSum_append_no_edges_right' depends on axioms: [propext, Quot.sound]
+'OddCarrier.dInact_stabilizes' depends on axioms: [propext, Quot.sound]
+'OddCarrier.natChoose_allMasks_count' depends on axioms: [propext, Quot.sound]
+'OddCarrier.natChoose_allMasks_dropCoord' depends on axioms: [propext, Quot.sound]
+'OddCarrier.evenProfileCount_eq_evenCount' depends on axioms: [propext, Quot.sound]
+'OddCarrier.gapMaskOptions_eq_aBlock' depends on axioms: [propext, Quot.sound]
+'OddCarrier.gapMaskWeight_eq_maskWeight' depends on axioms: [propext, Quot.sound]
+'OddCarrier.indepSum_eq_sum_allIndepSubsets' depends on axioms: [propext]
+'OddCarrier.Spec_iff_indep_active_masks' depends on axioms: [propext, Quot.sound]
+'OddCarrier.card_Spec_eq_F_mul_Z' depends on axioms: [propext, Quot.sound]
+'OddCarrier.allSpecProfiles_nodup' depends on axioms: [propext, Quot.sound]
+'OddCarrier.mem_allSpecProfiles_iff' depends on axioms: [propext, Quot.sound]
+'OddCarrier.allSpecProfiles_length' depends on axioms: [propext, Quot.sound]
+'OddCarrier.allSpecProfilesSubtype_nodup' depends on axioms: [propext, Quot.sound]
+'OddCarrier.mem_allSpecProfilesSubtype' depends on axioms: [propext, Quot.sound]
+'OddCarrier.card_Spec_subtype_eq_F_mul_Z' depends on axioms: [propext, Quot.sound]
+'OddCarrier.allMasks_nodup' depends on axioms: [propext, Quot.sound]
+'OddCarrier.allProperMaskLists_nodup' depends on axioms: [propext, Quot.sound]
+'OddCarrier.abandMasks_nodup' depends on axioms: [propext, Quot.sound]
+'OddCarrier.allProperMaskLists_perm_layers' depends on axioms: [propext, Quot.sound]
+'OddCarrier.abandMasks_clique' depends on axioms: [propext, Quot.sound]
+'OddCarrier.cellsMasks_no_edges' depends on axioms: [propext, Quot.sound]
+'OddCarrier.cells_diffuse_no_edges' depends on axioms: [propext, Quot.sound]
+'OddCarrier.aband_survivors_no_edges' depends on axioms: [propext, Quot.sound]
+'OddCarrier.N1a_two_branch_theorem' depends on axioms: [propext, Quot.sound]
+'OddCarrier.N1a_strict_two_valued' depends on axioms: [propext, Quot.sound]
+'OddCarrier.Dn_divisibility_iff' depends on axioms: [propext, Quot.sound]
+'OddCarrier.dInact_4_all_k' depends on axioms: [propext, Quot.sound]
+'OddCarrier.N1b_petersen_corona_all_k' depends on axioms: [propext, Quot.sound]
+'OddCarrier.Z_Cover_4_all_k' depends on axioms: [propext, Quot.sound]
+'OddCarrier.Z_Cover_5_all_k' depends on axioms: [propext, Quot.sound]
+'OddCarrier.D4_non_integer_all_k' depends on axioms: [propext, Quot.sound]
+'OddCarrier.D5_non_integer_all_k' depends on axioms: [propext, Quot.sound]
+'OddCarrier.petersen_vertex_count' does not depend on any axioms
+'OddCarrier.petersen_edge_count' depends on axioms: [propext]
+'OddCarrier.petersen_indep_poly_exact' depends on axioms: [propext]
+'OddCarrier.O_1_k_eq_2' depends on axioms: [propext]
+'OddCarrier.anchor_O_3_1' depends on axioms: [propext]
+'OddCarrier.anchor_F_2_3' does not depend on any axioms
+'OddCarrier.anchor_O_3_2' depends on axioms: [propext]
+'OddCarrier.anchor_rem_4_1' does not depend on any axioms
+'OddCarrier.anchor_Z_3_2' depends on axioms: [propext]
+'OddCarrier.anchor_Z_3_3' depends on axioms: [propext]
+'OddCarrier.anchor_L_4_1' does not depend on any axioms
+'OddCarrier.anchor_O_4_1' does not depend on any axioms
+'OddCarrier.anchor_O_4_2_50digits' does not depend on any axioms
+'OddCarrier.anchor_e_5_5' does not depend on any axioms
+'OddCarrier.anchor_n5_tier_separation' does not depend on any axioms
+'OddCarrier.anchor_L_5_4_eq_5_5' depends on axioms: [propext, Quot.sound]
+'OddCarrier.anchor_L_5_5_173d_lo' does not depend on any axioms
+'OddCarrier.anchor_L_5_5_173d_hi' does not depend on any axioms
+'OddCarrier.anchor_F_4_5_173d_lo' does not depend on any axioms
+'OddCarrier.anchor_F_4_5_173d_hi' does not depend on any axioms
+'OddCarrier.anchor_Z_5_4_242d_lo' does not depend on any axioms
+'OddCarrier.anchor_Z_5_4_242d_hi' does not depend on any axioms
+'OddCarrier.anchor_O_5_1_44d_lo' does not depend on any axioms
+'OddCarrier.anchor_O_5_2_256d_lo' does not depend on any axioms
+'OddCarrier.anchor_O_5_3_392d_lo' does not depend on any axioms
+'OddCarrier.anchor_O_5_4_415d_lo' does not depend on any axioms
+'OddCarrier.anchor_O_5_4_415d_hi' does not depend on any axioms
+'OddCarrier.anchor_O_5_5_416d_lo' does not depend on any axioms
+'OddCarrier.anchor_O_5_5_416d_hi' does not depend on any axioms
+'OddCarrier.anchor_O_5_5_eq_ten_mul_O_5_4' does not depend on any axioms
+'OddCarrier.natPowMod_eq' depends on axioms: [propext]
+'OddCarrier.aBlockMod_eq' depends on axioms: [propext]
+'OddCarrier.indepSum_append_split' depends on axioms: [propext]
+'OddCarrier.indepSum_filtered_pairs' depends on axioms: [propext, Quot.sound]
+'OddCarrier.dInact_6_all_k' depends on axioms: [propext, Quot.sound]
+'OddCarrier.Z_Cover_6_all_k' depends on axioms: [propext, Quot.sound]
+'OddCarrier.dInact6Mod_eq' depends on axioms: [propext, Quot.sound]
+'OddCarrier.dAct6Mod_eq' depends on axioms: [propext]
+'OddCarrier.rem6Last6_eq' depends on axioms: [propext, Quot.sound]
+'OddCarrier.D6_non_integer_all_k' depends on axioms: [propext, Quot.sound]
+'OddCarrier.D6_remainders_last6_exact' does not depend on any axioms
+'OddCarrier.dInact7Terms_count' does not depend on any axioms
+'OddCarrier.dInact7Terms_coeff_sum' does not depend on any axioms
+'OddCarrier.dInact7Mod_eq' depends on axioms: [propext, Quot.sound]
+'OddCarrier.dAct7Mod_eq' depends on axioms: [propext, Quot.sound]
+'OddCarrier.dAct_7_le_dInact7Formula' depends on axioms: [propext, Quot.sound]
+'OddCarrier.rem7Last6_eq' depends on axioms: [propext, Quot.sound]
+'OddCarrier.D7_non_integer_all_k' depends on axioms: [propext, Quot.sound]
+'OddCarrier.D7_remainders_last6_exact' does not depend on any axioms
+'OddCarrier.D4_not_dvd_all_k' depends on axioms: [propext, Quot.sound]
+'OddCarrier.D5_not_dvd_all_k' depends on axioms: [propext, Quot.sound]
+'OddCarrier.D6_not_dvd_all_k' depends on axioms: [propext, Quot.sound]
+'OddCarrier.witness41_U3Spec' depends on axioms: [propext, Quot.sound]
+'OddCarrier.witness41_not_Spec' depends on axioms: [propext, Quot.sound]
+'OddCarrier.witness41_not_realizable' depends on axioms: [propext, Quot.sound]
+'OddCarrier.mutG2_x_inGap' depends on axioms: [propext]
+'OddCarrier.mutG2_y_inGap' depends on axioms: [propext]
+'OddCarrier.mutG2_direct_obstruction' depends on axioms: [propext]
